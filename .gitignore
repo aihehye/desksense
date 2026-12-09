@@ -1,0 +1,16 @@
+# Secrets & local env (NEVER commit)
+.env
+.env.*
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local model checkpoints & temp render artifacts
+data/
+showcase/frames/
+showcase/tmp/
+*.tmp
